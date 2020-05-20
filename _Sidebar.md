@@ -1,5 +1,5 @@
 ## Getting Started
-- Getting Started with Gomoku
+- [Getting Started with Gomoku](https://github.com/Mangosata/Group_D_Gomoku/wiki/Getting-Started-with-Gomoku)
 
 ## Information
-- Change Log
+- [Change Log](https://github.com/Mangosata/Group_D_Gomoku/wiki/Information)
