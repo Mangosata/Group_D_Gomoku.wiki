@@ -7,3 +7,9 @@ Welcome to the Group_D_Gomoku wiki!
 ## Functions
 - [Mode Select](https://github.com/Mangosata/Group_D_Gomoku/issues/7): In this function, the player will select the mode between Man v/s Man and Man v/s Machine. In Man v/s Man, two players play their moves turn by turn. Whereas in Man v/s Machine mode, the player will play against trained software agent.
 - [Select the board size](https://github.com/Mangosata/Group_D_Gomoku/issues/11): This will allow the player to choose the size of the board. Two options will be provided: 19x19 and 15x15.
+- [Game Beginning](https://github.com/Mangosata/Group_D_Gomoku/issues/10):
+- [Player (1) Move](https://github.com/Mangosata/Group_D_Gomoku/issues/8)
+- [Player (2) Move](https://github.com/Mangosata/Group_D_Gomoku/issues/13)
+- [Computer Move](https://github.com/Mangosata/Group_D_Gomoku/issues/12)
+- [Winner Check](https://github.com/Mangosata/Group_D_Gomoku/issues/9)
+- [Is Board Full](https://github.com/Mangosata/Group_D_Gomoku/issues/6)
