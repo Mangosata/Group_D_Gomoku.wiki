@@ -11,5 +11,6 @@ Welcome to the Group_D_Gomoku wiki!
 - [Player (1) Move](https://github.com/Mangosata/Group_D_Gomoku/issues/8)
 - [Player (2) Move](https://github.com/Mangosata/Group_D_Gomoku/issues/13)
 - [Computer Move](https://github.com/Mangosata/Group_D_Gomoku/issues/12)
+- [Update Board](https://github.com/Mangosata/Group_D_Gomoku/issues/14): An input with two parameters(one for x coordinate and another for y) from the user will be taken in player move function. This function will check if the coordinates provided by the user are already used or not. In the case of not being used, the function will save the coordinates and write the value, 1 or -1 based upon the player's turn, in an array to further check if the coordinates are used. In the case where the coordinate is used, it will print "This place is already occupied" to the user.
 - [Winner Check](https://github.com/Mangosata/Group_D_Gomoku/issues/9)
 - [Is Board Full](https://github.com/Mangosata/Group_D_Gomoku/issues/6)
