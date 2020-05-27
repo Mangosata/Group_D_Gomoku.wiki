@@ -5,4 +5,4 @@ Welcome to the Group_D_Gomoku wiki!
 ## Information
 - [Change Log](https://github.com/Mangosata/Group_D_Gomoku/wiki/Change-Log)
 ## Functions
-- [Mode Select](https://github.com/Mangosata/Group_D_Gomoku/issues/7)
+- [Mode Select](https://github.com/Mangosata/Group_D_Gomoku/issues/7): In this function the player will select the mode between Man v/s Man and Man v/s Machine. 
