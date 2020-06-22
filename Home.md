@@ -16,3 +16,8 @@ Welcome to the Group_D_Gomoku wiki!
 - [Update Board](https://github.com/Mangosata/Group_D_Gomoku/issues/14): An input with two parameters(one for x coordinate and another for y) from the user will be taken in player move function. This function will check if the coordinates provided by the user are already used or not. In the case of not being used, the function will save the coordinates and write the value, 1 or -1 based upon the player's turn, in an array to further check if the coordinates are used. In the case where the coordinate is used, it will print "This place is already occupied" to the user.
 - [Winner Check](https://github.com/Mangosata/Group_D_Gomoku/issues/9): After every turn, this function will check if there are similar numbers are in a straight line vertically or horizontally or diagonally, if there is it will print the winner's name and break the Game Process Function and hence the user will be taken back to Game initialization Function.
 - [Is Board Full](https://github.com/Mangosata/Group_D_Gomoku/issues/6): It will check whether the array for updating coordinate values is reached is limit or not. If it has reached its limit, it will give a message "No more Space, Tie!!!".
+****
+## Console version
+- [Console version](https://github.com/Mangosata/Group_D_Gomoku/wiki/Console version)
+## graphic version
+- [Console version](https://github.com/Mangosata/Group_D_Gomoku/wiki/Graphic-version)
