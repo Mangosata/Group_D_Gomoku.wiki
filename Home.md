@@ -18,6 +18,6 @@ Welcome to the Group_D_Gomoku wiki!
 - [Is Board Full](https://github.com/Mangosata/Group_D_Gomoku/issues/6): It will check whether the array for updating coordinate values is reached is limit or not. If it has reached its limit, it will give a message "No more Space, Tie!!!".
 ****
 ## Console version
-- [Console version](https://github.com/Mangosata/Group_D_Gomoku/wiki/Console version)
+- [Console version](https://github.com/Mangosata/Group_D_Gomoku/wiki/Console-version)
 ## graphic version
-- [Console version](https://github.com/Mangosata/Group_D_Gomoku/wiki/Graphic-version)
+- [graphic version](https://github.com/Mangosata/Group_D_Gomoku/wiki/Graphic-version)
