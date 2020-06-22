@@ -8,4 +8,4 @@
 - [Console version](https://github.com/Mangosata/Group_D_Gomoku/wiki/Console-version)
 
 ## graphic version
-- [graphic version](https://github.com/Mangosata/Group_D_Gomoku/wiki/Graphic-version)
+- [Graphic version](https://github.com/Mangosata/Group_D_Gomoku/wiki/Graphic-version)
