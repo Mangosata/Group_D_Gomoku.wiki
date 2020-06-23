@@ -63,6 +63,8 @@
 
 ## How to run this version and the tests:
 
+***
+
 **GCC compiler is required**
 
 To run the program, Use this link to get the instructions : 
