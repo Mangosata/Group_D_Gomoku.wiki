@@ -20,5 +20,3 @@ Welcome to the Group_D_Gomoku wiki!
 - [Console version](https://github.com/Mangosata/Group_D_Gomoku/wiki/Console-version)
 ## Graphic version
 - [Graphic version](https://github.com/Mangosata/Group_D_Gomoku/wiki/Graphic-version)
-## Game process
-After running our game, the first thing you can see is our interface. You can not play the game until you click the **_Player vs Player_** button. When the **_Player vs Player_** clicked, the game start, and the player can put stones on the board. If one player wants to surrender, he can click the **_surrender_** button and it shows a winner message. When players need to do other things and they do not want to give up the game, they can click the **_pause_** button then no one can put stones anymore. When players do not want to play the game, they can click the **_quit_** button and the game will exit.
