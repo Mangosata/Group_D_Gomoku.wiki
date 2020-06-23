@@ -1,6 +1,16 @@
 - [Functions](#functions)
 - [How to run this version and the tests](#how-to-run-this-version-and-the-tests)
 - [Game Flow](#game-flow)
+
+## Macros
+- ### #define PATTERN_SIZE 5
+  - **@Description:** It defines the number of elements in a straight line required to win the game
+- ### #define NUMBER_OF_PATTERNS 4
+  - **@Description:** It defines the number of total patterns in which a player can win.
+## Global Variables
+- ### int pattern[NUMBER_OF_PATTERNS][PATTERN_SIZE][PATTERN_SIZE]
+  - **@Description:** The **pattern** array is defined as a global variable because it will consume more resources if it will generate the arrays every time while using the winner function
+
 ## Functions
 ****
 - ### int select_board_size(void)
@@ -62,6 +72,8 @@ To run the tests, Use this link to get the instructions :
 [Run the tests in Console Version](https://github.com/Mangosata/Group_D_Gomoku/tree/console_version#how-to-run-the-tests)
 
 ## Game Flow:
+
+***
 
 ### 1. **Compiling the code:** 
 
