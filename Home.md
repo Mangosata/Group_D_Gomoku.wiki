@@ -2,8 +2,7 @@ Welcome to the Group_D_Gomoku wiki!
 
 ## Getting Started
 - [Getting Started with Gomoku](https://github.com/Mangosata/Group_D_Gomoku/wiki/Getting-Started-with-Gomoku)
-## Information
-- [Change Log](https://github.com/Mangosata/Group_D_Gomoku/wiki/Change-Log)
+
 ## Functions
 #### Flow Chart
 ![Flow Chart](https://user-images.githubusercontent.com/65630771/82983175-a4c17a80-9fbd-11ea-94b6-db4f7af32326.PNG)
