@@ -1,6 +1,6 @@
 ## Introduction
 
-- For the console version, we provide two sizes of the board which are 15 * 15 and 19 * 19. For the graphic version, we only provide 19*19 board size.
+- This page is for the graphic version. For the graphic version, we only provide 19*19 board size.
 ****
 ## Global variables
 - extern int START_PLAYER_GAME
