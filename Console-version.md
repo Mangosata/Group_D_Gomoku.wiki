@@ -3,6 +3,88 @@
 - [Game Flow](#game-flow)
 ## Functions
 ****
+- ### int select_board_size(void)
+  - **@Description:** This function is made for the console version where in this function an input will taken from to select the board size. User will have to input "1" if user want to play on 15x15 board or "2" if user want to play on 19x19 board. The returned value is the board size, the function will return 15 or 19 depending upon the user's input.
+  - **@Input:** void
+  - **@Return:** It will return the **board size**, that would be either 15 or 19.
+
+- ### void display_board(int board_size, char board[][board_size])
+  - **@Description:** This function is for console version, where the board is displayed in "-", "X" and "O" signs.
+      - "-" represents the empty block
+      - "X" represents the black stone
+      - "O" represents the white stone
+  - **@Input:** int board_size, char board[][board_size]
+  - **@Return:** It returns nothing. It displays the board on terminal
+
+- ### void player_move(int board_size, char board[][board_size], int player_name)
+  - **@Description:** This function will take coordinates' value (i.e. row number and column number) from the user and check if the inputted coordinates are within defined range or not. After that, it will call update_board () to check if the coordinated are already occupied or not.
+  - **@Input:** int board_size, char board[][board_size], int player_name
+  - **@Return:** It returns nothing. It takes care of validity of player's move and store the player's move in the board, if everything goes perfectly.
+
+- ### void generate_patterns(void)
+  - **@Description:** This function will generate the 4 different patterns that will be used for checking the status of victory. In the game of Gomoku, a player can win if he/she has 5 same color stones in any of the below 4 cases:
+     1. Vertical 	(90 degrees)
+     2. Horizontal	(0 degrees)
+     3. Diagonal 	(45 degrees)
+     4. Diagonal 	(135 degrees)
+  - **@Input:** void
+  - **@Return:** It returns nothing but it stores patterns in global variable patterns that can be used in other functions.
+
+- ### int update_board(int row, int column, int board_size, char board[][board_size])
+  - **@Description:** 
+  - **@Input:** 
+  - **@Return:** 
+
+- ### 
+  - **@Description:** 
+  - **@Input:** 
+  - **@Return:** 
+
+- ### 
+  - **@Description:** 
+  - **@Input:** 
+  - **@Return:** 
+
+- ### 
+  - **@Description:** 
+  - **@Input:** 
+  - **@Return:** 
+
+- ### 
+  - **@Description:** 
+  - **@Input:** 
+  - **@Return:** 
+
+- ### 
+  - **@Description:** 
+  - **@Input:** 
+  - **@Return:** 
+
+- ### 
+  - **@Description:** 
+  - **@Input:** 
+  - **@Return:** 
+
+- ### 
+  - **@Description:** 
+  - **@Input:** 
+  - **@Return:** 
+
+- ### 
+  - **@Description:** 
+  - **@Input:** 
+  - **@Return:** 
+
+- ### 
+  - **@Description:** 
+  - **@Input:** 
+  - **@Return:** 
+
+- ### void delay(float number_of_seconds)
+  - **@Description:** It creates a delay in seconds
+  - **@Input:** float number_of_seconds
+  - **@Return:** It returns nothing. The program does not leave this function until defined number of seconds passes.
+
 - ### put_stone_logic(float x, float y, int player): 
   - **@Description:** Control the logic of putting stones. Check if a stone is overlay. If not, put it. 
   - **@Input:** float x, float y, int player
@@ -81,7 +163,7 @@ Here as you can see in the picture below, **Player 1** is assigned with "**X**" 
 
  5. **Victory:**
 
-If any player accomplish 5 signs (stones) a straight line, it could be horizontal, vertical or diagonal, it will declare the winner.
+If any player accomplish 5 signs (stones) in a straight line, it could be horizontal, vertical or diagonal, it will declare the winner.
 
 ![08](https://user-images.githubusercontent.com/65630771/85466956-92187200-b578-11ea-9063-9930580d3396.png)
 
