@@ -19,3 +19,7 @@ To run the program, Use this link to get the instructions :
 
 To run the tests, Use this link to get the instructions :
 [Run the tests in Console Version](https://github.com/Mangosata/Group_D_Gomoku/tree/console_version#how-to-run-the-tests)
+
+## Game Flow:
+
+ ![compile](data/01.png)
