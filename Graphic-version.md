@@ -1,1 +1,27 @@
-test
+## Function
+****
+close_window(GtkWindow *window, cairo_surface_t *surface): Quit the game and close the window.
+
+button_start_player(): When clicked, start the player vs player game. Player 1 (black) first, in the meanwhile, this button will be locked.
+
+button_surrender(GtkWidget *window,GtkWidget *box,GtkWidget *label1,GtkWidget *frame1,int argc, char*argv[]): When clicked, the current player will lose. In addition, The program will then display another player is winner message.
+
+button_pause(GtkWidget *pause): When clicked, the game will be paused, no player can put the stone and the pause button will change to resume button. Clicked again, the player can put stone again and the resume button will change to pause button.
+
+clear_surface(void): Initialize the surface to white.
+
+gboolean configure_event_cb(GtkWidget *widget, GdkEventConfigure *event, gpointer data): Create a new surface of the appropriate size to store our scribbles
+
+gboolean draw_board(GtkWidget *widget, cairo_t *cr, cairo_t *cr1, cairo_t *cr2, cairo_t *cr3, gpointer user_data): Draw the board with background color. The board has an 18 * 18 size and the background color is off-white.
+
+draw_stone(GtkWidget *widget, gdouble x, gdouble y): Draw the black stone and blue stone, player 1 is black, player 2 is blue.
+
+gboolean button_press_event_cb(GtkWidget *widget, GdkEventButton *event, gpointer data): Handle button press events by putting a stone, depending on which player is playing now. The button-press signal handler receives a GdkEventButton struct which contains this information. If mouse clicks near the intersection, and only when xflag and yflag both satisfy the requirements, put the stone on the board.
+
+create_button(GtkWidget *button_box): Create 4 buttons to select the mode.
+
+activate(GtkApplication *app, gpointer user_data): Generate the graphic window. This function is the principle of GTK 3.0, it will be called in main.c
+
+put_stone_logic(float x, float y, int player): Control the logic of putting stones. Check if stone is overlay. If not, put it. @Return: 1 is not overlay, 0 is overlay. If player 1 is playing, set the value to 1. If player 2 is playing, set the value to 2. If the mouse clicking is not in the board area, do nothing.
+
+check_winner(int board_array[ROW][COL], int player): Check the condition of win and who wins the game
