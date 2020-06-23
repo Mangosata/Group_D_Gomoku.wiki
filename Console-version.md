@@ -1,5 +1,18 @@
-## Functions
+## Introduction
+
+- For the console version, we provide two sizes of the board which are 15 * 15 and 19 * 19. For the graphic version, we only provide 19*19 board size.
 ****
+## Global variables
+- extern int START_PLAYER_GAME
+- extern int PLAYER
+- extern int PAUSE_GAME
+- extern int WINNER_FLAG
+- extern int BOARD_ARRAY[ROW][COL]
+
+****
+
+## Functions
+
 - ### put_stone_logic(float x, float y, int player): 
   - **@Description:** Control the logic of putting stones. Check if a stone is overlay. If not, put it. 
   - **@Input:** float x, float y, int player
