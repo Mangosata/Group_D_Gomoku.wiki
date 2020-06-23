@@ -31,69 +31,25 @@
   - **@Return:** It returns nothing but it stores patterns in global variable patterns that can be used in other functions.
 
 - ### int update_board(int row, int column, int board_size, char board[][board_size])
-  - **@Description:** 
-  - **@Input:** 
-  - **@Return:** 
+  - **@Description:** This function is used to check if the coordinated are used before or not. This function returns an integer. If the returned integer is 1, the permission to update the board coordinate's value will be declined. Otherwise if the returned integer is 0, the permission to update the board coordinate's value will be granted.
+  - **@Input:** int row, int column, int board_size, char board[][board_size]
+  - **@Return:** If '0' is returned that means the permission to update the board is granted and if '1' is returned, the permission to update the board is declined.
 
-- ### 
-  - **@Description:** 
-  - **@Input:** 
-  - **@Return:** 
+- ### void is_full_board(int board_size, char board[][board_size])
+  - **@Description:** This function will check if all the spaces on the board are filled. In the case all the spaces are filled, the function will declare the match as a TIE.
+  - **@Input:** int board_size, char board[][board_size]
+  - **@Return:** Nothing
 
-- ### 
-  - **@Description:** 
-  - **@Input:** 
-  - **@Return:** 
-
-- ### 
-  - **@Description:** 
-  - **@Input:** 
-  - **@Return:** 
-
-- ### 
-  - **@Description:** 
-  - **@Input:** 
-  - **@Return:** 
-
-- ### 
-  - **@Description:** 
-  - **@Input:** 
-  - **@Return:** 
-
-- ### 
-  - **@Description:** 
-  - **@Input:** 
-  - **@Return:** 
-
-- ### 
-  - **@Description:** 
-  - **@Input:** 
-  - **@Return:** 
-
-- ### 
-  - **@Description:** 
-  - **@Input:** 
-  - **@Return:** 
-
-- ### 
-  - **@Description:** 
-  - **@Input:** 
-  - **@Return:** 
+- ### int check_winner(int board_size, char board[][board_size], int player_name)
+  - **@Description:** After every turn, this function will check if there are similar numbers (representing the similar colour stones) are in a straight line vertically or horizontally or diagonally. If there is a straight line, it will print the winner's name.
+  - **@Input:** int board_size, char board[][board_size], int player_name
+  - **@Return:** It returns '1' in case there is no winner.
 
 - ### void delay(float number_of_seconds)
   - **@Description:** It creates a delay in seconds
   - **@Input:** float number_of_seconds
   - **@Return:** It returns nothing. The program does not leave this function until defined number of seconds passes.
 
-- ### put_stone_logic(float x, float y, int player): 
-  - **@Description:** Control the logic of putting stones. Check if a stone is overlay. If not, put it. 
-  - **@Input:** float x, float y, int player
-  - **@Return:** 1 is not overlay, 0 is overlay. If player 1 is playing, set the value to 1. If player 2 is playing, set the value to 2. If the mouse clicking is not in the board area, do nothing.
-
-- ### check_winner(int board_array[ROW][COL], int player): 
-  - **@Description:** If there is a winner, it should be the last value of PLAYER, because the value of the PLAYER has changed once in draw_stone.
-  - **@Input:** board_array[ROW][COl]. 
-  - **@Return:** 1 has a winner, 0 is no winner. Check if there is a winner. If there is a winner, it should be the last value of PLAYER, because the value of the PLAYER has changed once in draw_stone.
 
 ## How to run this version and the tests:
 
@@ -107,7 +63,7 @@ To run the tests, Use this link to get the instructions :
 
 ## Game Flow:
 
-1. **Compiling the code:** 
+### 1. **Compiling the code:** 
 
 Code can be compiled by using the command as below:
 ``` bash
@@ -118,7 +74,7 @@ make all
 
 It will create create objects in the **build** folder and executable file named "**main_game**" in the **bin** folder. 
 
-2. **Running the code:** 
+### 2. **Running the code:** 
 
 To run the program, the following command is needed to be used:
 ``` bash
@@ -129,7 +85,7 @@ To run the program, the following command is needed to be used:
 
 The program will start. Since **Gomoku** can be played on both 15x15 and 19x19 size boards, User will required to input either 1 or 2 depending upon the board size selection choice. 
 
-3. **Selection of Board Size:** 
+### 3. **Selection of Board Size:** 
 
  - If the user inputs number other than 1 or 2, It will ask user to enter valid numbers.
 
@@ -141,7 +97,7 @@ The program will start. Since **Gomoku** can be played on both 15x15 and 19x19 s
 
 At this stage, a random number generator will give the first turn to either **Player 1** or **Player 2**.
 
-4. **Turns:**
+### 4. **Turns:**
 
  At this time, the game has started. Players will be asked to input the coordinates, that are row number and column, where they want to place their stone. User are required to enter the row and column in the range of (0 to board_size-1) 
 
@@ -161,7 +117,7 @@ Here as you can see in the picture below, **Player 1** is assigned with "**X**" 
 
 ![07](https://user-images.githubusercontent.com/65630771/85466955-92187200-b578-11ea-975c-97fc7ca5e0b7.png)
 
- 5. **Victory:**
+### 5. **Victory:**
 
 If any player accomplish 5 signs (stones) in a straight line, it could be horizontal, vertical or diagonal, it will declare the winner.
 
