@@ -1,3 +1,6 @@
+- [Functions](#functions)
+- [How to run this version and the tests](#how-to-run-this-version-and-the-tests)
+- [Game Flow](#game-flow)
 ## Functions
 ****
 - ### put_stone_logic(float x, float y, int player): 
