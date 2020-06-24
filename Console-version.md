@@ -2,6 +2,7 @@
 - [Global Variables](#global-variables)
 - [Functions](#functions)
 - [How to run this version and the tests](#how-to-run-this-version-and-the-tests)
+- [Flow Chart](_edit#flow-chart)
 - [Game Flow](#game-flow)
   * [Compiling the code](#1-compiling-the-code)
   * [Running the code](#2-running-the-code)
@@ -79,6 +80,12 @@ To run the program, Use this link to get the instructions :
 
 To run the tests, Use this link to get the instructions :
 [Run the tests in Console Version](https://github.com/Mangosata/Group_D_Gomoku/tree/console_version#how-to-run-the-tests)
+
+## Flow Chart:
+
+***
+![Flowchart](https://user-images.githubusercontent.com/65630771/85488534-74f59a80-b59c-11ea-825d-62aaaf0e945d.jpg)
+
 
 ## Game Flow:
 
