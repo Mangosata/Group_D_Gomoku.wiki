@@ -9,4 +9,9 @@ If one player wants to surrender, he can click the **_surrender_** button and it
 ![](https://img-blog.csdnimg.cn/20200623131202913.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzIzMjI5ODk5,size_16,color_FFFFFF,t_70)
 When players need to do other things and they do not want to give up the game, they can click the **_pause_** button then no one can put stones anymore. 
 ![](https://img-blog.csdnimg.cn/20200623131201824.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzIzMjI5ODk5,size_16,color_FFFFFF,t_70)
+
+Once one player put five stones in a line, he will win the game. In addition, a winner message will be shown on the board.
+
+![](https://img-blog.csdnimg.cn/20200624101849807.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzIzMjI5ODk5,size_16,color_FFFFFF,t_70)
+
 When players do not want to play the game, they can click the **_quit_** button and the game will exit.
