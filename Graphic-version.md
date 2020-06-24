@@ -109,4 +109,5 @@ Next, enter the following command in the terminal:
 ./main
 ```
 After that you can run the game.
+###Flow Chart
 ![](https://img-blog.csdnimg.cn/20200624090306486.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzIzMjI5ODk5,size_16,color_FFFFFF,t_70)
