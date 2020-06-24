@@ -1,13 +1,25 @@
+- [Macros](#macros)
 - [Global Variables](#global-variables)
 - [Function](#function)
 - [How to run this version](#how-to-run-this-version)
 
+## Macros
+- ### #define PATTERN_SIZE 5
+  - **@Description:** It defines the number of elements in a straight line required to win the game
+- ### #define NUMBER_OF_PATTERNS 4
+  - **@Description:** It defines the number of total patterns in which a player can win.
+****
 ## Global Variables
 - ### extern int START_PLAYER_GAME
+  - **@Description:** nitialize the status of start, 0 means not start yet, -1 means game over, 1 means game started.
 - ### extern int PLAYER
+  - **@Description:** Initialize the player, it should be player 1 (black) first.
 - ### extern int PAUSE_GAME
+  - **@Description:** Initialize the status of pause, 0 means not pause.
 - ### extern int WINNER_FLAG
+  - **@Description:** Initialize the winner status, 0 means no winner yet.
 - ### extern int BOARD_ARRAY[ROW][COL]
+  - **@Description:** Initialize the board array, 0 means no stone, 1 means player 1's stone, 2 means player 2's stone.
 
 ****
 ## Function
