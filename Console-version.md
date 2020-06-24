@@ -1,6 +1,13 @@
+- [Macros](#macros)
+- [Global Variables](#global-variables)
 - [Functions](#functions)
 - [How to run this version and the tests](#how-to-run-this-version-and-the-tests)
 - [Game Flow](#game-flow)
+  * [Compiling the code](#1-compiling-the-code)
+  * [Running the code](#2-running-the-code)
+  * [Selection of Board Size](#3-selection-of-board-size)
+  * [Turns](#4-turns)
+  * [Victory](#5-victory)
 
 ## Macros
 - ### #define PATTERN_SIZE 5
