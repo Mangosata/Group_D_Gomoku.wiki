@@ -2,7 +2,7 @@
 - [Global Variables](#global-variables)
 - [Functions](#functions)
 - [How to run this version and the tests](#how-to-run-this-version-and-the-tests)
-- [Flow Chart](_edit#flow-chart)
+- [Flow Chart](#flow-chart)
 - [Game Flow](#game-flow)
   * [Compiling the code](#1-compiling-the-code)
   * [Running the code](#2-running-the-code)
