@@ -1,13 +1,10 @@
-## Introduction
+- [Global Variables](#global-variables)
+- [Functions](#functions)
+- [How to run this version](#how-to-run-this-version)
 
-- This page is for the graphic version. For the graphic version, we only provide 19*19 board size.
-****
-## Global variables
-- extern int START_PLAYER_GAME
-- extern int PLAYER
-- extern int PAUSE_GAME
-- extern int WINNER_FLAG
-- extern int BOARD_ARRAY[ROW][COL]
+## Global Variables
+- ### int pattern[NUMBER_OF_PATTERNS][PATTERN_SIZE][PATTERN_SIZE]
+  - **@Description:** The **pattern** array is defined as a global variable because it will consume more resources if it will generate the arrays every time while using the winner function
 
 ****
 ## Function
@@ -48,12 +45,65 @@
 - ### activate(GtkApplication *app, gpointer user_data): 
   - **@Description:** Generate the graphic window. This function is the principle of GTK 3.0, it will be called in main.c
 
-- ### put_stone_logic(float x, float y, int player): 
-  - **@Description:** Control the logic of putting stones. Check if a stone is overlay. If not, put it. 
-  - **@Input:** float x, float y, int player
-  - **@Return:** 1 is not overlay, 0 is overlay. If player 1 is playing, set the value to 1. If player 2 is playing, set the value to 2. If the mouse clicking is not in the board area, do nothing.
+- ### int select_board_size(void)
+  - **@Description:** This function is made for the console version where in this function an input will taken from to select the board size. User will have to input "1" if user want to play on 15x15 board or "2" if user want to play on 19x19 board. The returned value is the board size, the function will return 15 or 19 depending upon the user's input.
+  - **@Input:** void
+  - **@Return:** It will return the **board size**, that would be either 15 or 19.
 
-- ### check_winner(int board_array[ROW][COL], int player): 
-  - **@Description:** If there is a winner, it should be the last value of PLAYER, because the value of the PLAYER has changed once in draw_stone.
-  - **@Input:** board_array[ROW][COl]. 
-  - **@Return:** 1 has a winner, 0 is no winner. Check if there is a winner. If there is a winner, it should be the last value of PLAYER, because the value of the PLAYER has changed once in draw_stone.
+- ### void display_board(int board_size, char board[][board_size])
+  - **@Description:** This function is for console version, where the board is displayed in "-", "X" and "O" signs.
+      - "-" represents the empty block
+      - "X" represents the black stone
+      - "O" represents the white stone
+  - **@Input:** int board_size, char board[][board_size]
+  - **@Return:** It returns nothing. It displays the board on terminal
+
+- ### void player_move(int board_size, char board[][board_size], int player_name)
+  - **@Description:** This function will take coordinates' value (i.e. row number and column number) from the user and check if the inputted coordinates are within defined range or not. After that, it will call update_board () to check if the coordinated are already occupied or not.
+  - **@Input:** int board_size, char board[][board_size], int player_name
+  - **@Return:** It returns nothing. It takes care of validity of player's move and store the player's move in the board, if everything goes perfectly.
+
+- ### void generate_patterns(void)
+  - **@Description:** This function will generate the 4 different patterns that will be used for checking the status of victory. In the game of Gomoku, a player can win if he/she has 5 same color stones in any of the below 4 cases:
+     1. Vertical 	(90 degrees)
+     2. Horizontal	(0 degrees)
+     3. Diagonal 	(45 degrees)
+     4. Diagonal 	(135 degrees)
+  - **@Input:** void
+  - **@Return:** It returns nothing but it stores patterns in global variable patterns that can be used in other functions.
+
+- ### int update_board(int row, int column, int board_size, char board[][board_size])
+  - **@Description:** This function is used to check if the coordinated are used before or not. This function returns an integer. If the returned integer is 1, the permission to update the board coordinate's value will be declined. Otherwise if the returned integer is 0, the permission to update the board coordinate's value will be granted.
+  - **@Input:** int row, int column, int board_size, char board[][board_size]
+  - **@Return:** If '0' is returned that means the permission to update the board is granted and if '1' is returned, the permission to update the board is declined.
+
+- ### void is_full_board(int board_size, char board[][board_size])
+  - **@Description:** This function will check if all the spaces on the board are filled. In the case all the spaces are filled, the function will declare the match as a TIE.
+  - **@Input:** int board_size, char board[][board_size]
+  - **@Return:** Nothing
+
+- ### int check_winner(int board_size, char board[][board_size], int player_name)
+  - **@Description:** After every turn, this function will check if there are similar numbers (representing the similar colour stones) are in a straight line vertically or horizontally or diagonally. If there is a straight line, it will print the winner's name.
+  - **@Input:** int board_size, char board[][board_size], int player_name
+  - **@Return:** It returns '1' in case there is no winner.
+
+- ### void delay(float number_of_seconds)
+  - **@Description:** It creates a delay in seconds
+  - **@Input:** float number_of_seconds
+  - **@Return:** It returns nothing. The program does not leave this function until defined number of seconds passes.
+
+****
+## How to run this version
+Firstly, you need to open the root folder and open the terminal. Then use this command line:
+```bash
+make
+```
+Then, you will have graphic.o, game_logic.o, button_logic.o in the build folder and main file in the bin folder.
+
+Next, enter the following command in the terminal:
+
+```bash
+./main
+```
+
+After that you can run the game.
