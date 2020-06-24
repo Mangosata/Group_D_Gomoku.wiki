@@ -1,4 +1,5 @@
-Welcome to the Group_D_Gomoku wiki!
+**Welcome to the Group_D_Gomoku wiki!**
+
 In this wiki, you can find the function explanations for the console version and graphic version. Besides, we also provide a whole game flow in Getting Started.
 
 For the console version, we provide two board size, one is 15 * 15, another is 19 * 19.
