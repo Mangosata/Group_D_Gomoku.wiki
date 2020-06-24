@@ -1,5 +1,5 @@
 - [Global Variables](#global-variables)
-- [Functions](#functions)
+- [Function](#function)
 - [How to run this version](#how-to-run-this-version)
 
 ## Global Variables
