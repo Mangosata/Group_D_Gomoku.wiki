@@ -3,8 +3,11 @@
 - [How to run this version](#how-to-run-this-version)
 
 ## Global Variables
-- ### int pattern[NUMBER_OF_PATTERNS][PATTERN_SIZE][PATTERN_SIZE]
-  - **@Description:** The **pattern** array is defined as a global variable because it will consume more resources if it will generate the arrays every time while using the winner function
+- ### extern int START_PLAYER_GAME
+- ### extern int PLAYER
+- ### extern int PAUSE_GAME
+- ### extern int WINNER_FLAG
+- ### extern int BOARD_ARRAY[ROW][COL]
 
 ****
 ## Function
@@ -105,5 +108,5 @@ Next, enter the following command in the terminal:
 ```bash
 ./main
 ```
-
 After that you can run the game.
+![](https://img-blog.csdnimg.cn/20200624090306486.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzIzMjI5ODk5,size_16,color_FFFFFF,t_70)
